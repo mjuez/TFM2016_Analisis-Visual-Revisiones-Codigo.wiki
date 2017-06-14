@@ -243,8 +243,8 @@ http://localhost:3000/api/pulls/filter/repo/mjuez/TFM2016_Analisis-Visual-Revisi
 
 Se obtiene una respuesta JSON similar a la mostrada en [Obtención de listado de pull requests](#obtención-de-listado-de-pull-requests).
 
-## Estadísticas medias de valores numéricos de pull requests
-Una petición `GET` a la siguiente ruta permite obtener los siguientes valores medios de las pull requests:
+## Estadísticas medias de valores numéricos de todas las pull requests
+Una petición `GET` a la siguiente ruta permite obtener los siguientes valores medios de todas las pull requests almacenadas:
 * `changed_files` ficheros modificados.
 * `additions` líneas añadidas.
 * `deletions` líneas eliminadas.
@@ -280,3 +280,56 @@ Se obtiene la siguiente respuesta JSON:
     "review_comments": 4
 }
 ```
+
+## Estadísticas medias de valores numéricos de pull requests filtradas por repositorio
+Una petición `GET` a la siguiente ruta permite obtener los siguientes valores medios de las pull requests de un repositorio concreto:
+* `changed_files` ficheros modificados.
+* `additions` líneas añadidas.
+* `deletions` líneas eliminadas.
+* `commits`.
+* `comments` comentarios.
+* `reviews` revisiones.
+* `review_comments` comentarios de revisión.
+
+```
+/api/pulls/filter/repo/:propietario_repositorio/:nombre_repositorio/stats/means
+```
+
+### Parámetros:
+* `:propietario_repositorio` usuario/organización propietario del repositorio.
+* `:nombre_repositorio` nombre del repositorio.
+
+### Ejemplo:
+Por ejemplo, con una petición a:
+
+```
+http://localhost:3000/api/pulls/filter/repo/mjuez/TFM2016_Analisis-Visual-Revisiones-Codigo/stats/means
+```
+
+Se obtiene una respuesta JSON similar a la mostrada en [Estadísticas medias de valores numéricos de todas las pull requests](#estadísticas-medias-de-valores-numéricos-de-todas-las-pull-requests).
+
+## Estadísticas medias de valores numéricos de pull requests filtradas por usuario
+Una petición `GET` a la siguiente ruta permite obtener los siguientes valores medios de las pull requests creadas por un usuario concreto:
+* `changed_files` ficheros modificados.
+* `additions` líneas añadidas.
+* `deletions` líneas eliminadas.
+* `commits`.
+* `comments` comentarios.
+* `reviews` revisiones.
+* `review_comments` comentarios de revisión.
+
+```
+/api/pulls/filter/user/:usuario/stats/means
+```
+
+### Parámetros:
+* `:usuario` usuario que ha creado las pull requests.
+
+### Ejemplo:
+Por ejemplo, con una petición a:
+
+```
+http://localhost:3000/api/pulls/filter/user/mjuez/stats/means
+```
+
+Se obtiene una respuesta JSON similar a la mostrada en [Estadísticas medias de valores numéricos de todas las pull requests](#estadísticas-medias-de-valores-numéricos-de-todas-las-pull-requests).
