@@ -244,7 +244,14 @@ http://localhost:3000/api/pulls/filter/repo/mjuez/TFM2016_Analisis-Visual-Revisi
 Se obtiene una respuesta JSON similar a la mostrada en [Obtención de listado de pull requests](#obtención-de-listado-de-pull-requests).
 
 ## Estadísticas medias de valores numéricos de pull requests
-Una petición `GET` a la siguiente ruta permite obtener los valores medios de ficheros modificados (`changed_files`), líneas añadidas (`additions`), líneas eliminadas (`deletions`), `commits`, comentarios (`comments`), revisiones (`reviews`) y comentarios de revisión (`review_comments`).
+Una petición `GET` a la siguiente ruta permite obtener los siguientes valores medios de las pull requests:
+* `changed_files` ficheros modificados.
+* `additions` líneas añadidas.
+* `deletions` líneas eliminadas.
+* `commits`.
+* `comments` comentarios.
+* `reviews` revisiones.
+* `review_comments` comentarios de revisión.
 
 ```
 /api/pulls/stats/means
