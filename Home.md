@@ -2,7 +2,7 @@ Anvireco es una herramienta para la extracción y visualización de datos sobre 
 
 Ésta wiki tiene como objetivo ofrecer manuales de usuario tanto para la API de la herramienta como para el cliente.
 ## Índice
-* Uso de la API
+* [[Uso de la API]]
   * Pull Requests
   * Usuarios
   * Revisiones
