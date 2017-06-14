@@ -172,3 +172,23 @@ Se obtiene la siguiente respuesta JSON:
     "last_page": 116
 }
 ```
+
+## Obtención de listado de pull requests paginado
+Una petición `GET` a la siguiente ruta permite obtener una página del listado de pull requests almacenados.
+Los resultados están ordenados ascendentemente por fecha de creación. 
+
+```
+/api/pulls/page/:número_página
+```
+
+### Parámetros:
+* `:número_página` número de página [1..n]
+
+### Ejemplo:
+Por ejemplo, con una petición a:
+
+```
+http://localhost:3000/api/pulls/page/1
+```
+
+Se obtiene la misma respuesta JSON que en el [apartado anterior](#obtención-de-listado-de-pull-requests)
