@@ -191,4 +191,25 @@ Por ejemplo, con una petición a:
 http://localhost:3000/api/pulls/page/1
 ```
 
-Se obtiene la misma respuesta JSON que en el [apartado anterior](#obtención-de-listado-de-pull-requests)
+Se obtiene una respuesta JSON similar a la mostrada en [Obtención de listado de pull requests](#obtención-de-listado-de-pull-requests)
+
+## Obtención de listado de pull requests ordenado y paginado
+Una petición `GET` a la siguiente ruta permite obtener una página del listado de pull requests almacenados ordenados por un criterio concreto.
+
+```
+/api/pulls/order/:criterio/:dirección/page/:número_página
+```
+
+### Parámetros:
+* `:criterio` es el criterio de ordenación, puede ser por fecha (`date`), por nombre (`name`), o por número de revisiones (`reviews`).
+* `:dirección` puede ser ascendente (`asc`) o descendente (`desc`).
+* `:número_página` número de página [1..n]
+
+### Ejemplo:
+Por ejemplo, con una petición a:
+
+```
+http://localhost:3000/api/pulls/order/date/asc/page/1
+```
+
+Se obtiene una respuesta JSON similar a la mostrada en [Obtención de listado de pull requests](#obtención-de-listado-de-pull-requests)
