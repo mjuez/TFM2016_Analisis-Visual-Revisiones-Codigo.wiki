@@ -191,7 +191,7 @@ Por ejemplo, con una petición a:
 http://localhost:3000/api/pulls/page/1
 ```
 
-Se obtiene una respuesta JSON similar a la mostrada en [Obtención de listado de pull requests](#obtención-de-listado-de-pull-requests)
+Se obtiene una respuesta JSON similar a la mostrada en [Obtención de listado de pull requests](#obtención-de-listado-de-pull-requests).
 
 ## Obtención de listado de pull requests ordenado y paginado
 Una petición `GET` a la siguiente ruta permite obtener una página del listado de pull requests almacenados ordenados por un criterio concreto.
@@ -215,7 +215,7 @@ Por ejemplo, con una petición a:
 http://localhost:3000/api/pulls/order/date/asc/page/1
 ```
 
-Se obtiene una respuesta JSON similar a la mostrada en [Obtención de listado de pull requests](#obtención-de-listado-de-pull-requests)
+Se obtiene una respuesta JSON similar a la mostrada en [Obtención de listado de pull requests](#obtención-de-listado-de-pull-requests).
 
 ## Obtención de listado de pull requests de un repositorio concreto, ordenado y paginado
 Una petición `GET` a la siguiente ruta permite obtener una página del listado de pull requests de un repositorio concreto ordenados siguiendo un criterio determinado.
@@ -241,4 +241,35 @@ Por ejemplo, con una petición a:
 http://localhost:3000/api/pulls/filter/repo/mjuez/TFM2016_Analisis-Visual-Revisiones-Codigo/order/date/asc/page/1
 ```
 
-Se obtiene una respuesta JSON similar a la mostrada en [Obtención de listado de pull requests](#obtención-de-listado-de-pull-requests)
+Se obtiene una respuesta JSON similar a la mostrada en [Obtención de listado de pull requests](#obtención-de-listado-de-pull-requests).
+
+## Estadísticas medias de valores numéricos de pull requests
+Una petición `GET` a la siguiente ruta permite obtener los valores medios de ficheros modificados (`changed_files`), líneas añadidas (`additions`), líneas eliminadas (`deletions`), `commits`, comentarios (`comments`), revisiones (`reviews`) y comentarios de revisión (`review_comments`).
+
+```
+/api/pulls/stats/means
+```
+
+### Parámetros:
+*Esta ruta no precisa de parámetros.*
+
+### Ejemplo:
+Por ejemplo, con una petición a:
+
+```
+http://localhost:3000/api/pulls/stats/means
+```
+
+Se obtiene la siguiente respuesta JSON:
+
+```json
+{
+    "changed_files": 34,
+    "additions": 1664,
+    "deletions": 764,
+    "commits": 16,
+    "comments": 4,
+    "reviews": 1,
+    "review_comments": 4
+}
+```
