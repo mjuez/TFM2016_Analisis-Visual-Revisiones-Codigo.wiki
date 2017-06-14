@@ -129,7 +129,9 @@ Se obtiene la siguiente respuesta JSON:
 
 ## Obtención de listado de pull requests
 Una petición `GET` a la siguiente ruta permite obtener el listado de pull requests almacenados.
+
 Los resultados están ordenados ascendentemente por fecha de creación. 
+
 Si hay más de 100 resultados, se retornan los 100 primeros.
 
 ```
