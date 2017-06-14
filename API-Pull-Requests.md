@@ -126,3 +126,49 @@ Se obtiene la siguiente respuesta JSON:
     ]
 }
 ```
+
+## Obtención de listado de pull requests
+Una petición `GET` a la siguiente ruta permite obtener el listado de pull requests almacenados.
+Los resultados están ordenados ascendentemente por fecha de creación. 
+Si hay más de 100 resultados, se retornan los 100 primeros.
+
+```
+/api/pulls
+```
+
+### Parámetros:
+Esta ruta no precisa de parámetros. 
+
+### Ejemplo:
+Por ejemplo.
+
+```
+http://localhost:3000/api/pulls
+```
+
+Se obtiene la siguiente respuesta JSON:
+
+```json
+{
+    "data": [
+        {
+            "_id": "5937fa95c857f7001107f94c",
+            "id": 1767,
+            "html_url": "https://github.com/elastic/elasticsearch/pull/356",
+            "number": 356,
+            "state": "closed",
+            ...
+        },
+        {
+            "_id": "5937fa95c857f7001107f94d",
+            "id": 4077,
+            "html_url": "https://github.com/elastic/elasticsearch/pull/368",
+            "number": 368,
+            "state": "closed",
+            ...
+        },
+        ...
+    ],
+    "last_page": 116
+}
+```
