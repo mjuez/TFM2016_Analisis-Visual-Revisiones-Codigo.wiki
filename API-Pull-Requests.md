@@ -137,7 +137,7 @@ Si hay más de 100 resultados, se retornan los 100 primeros.
 ```
 
 ### Parámetros:
-Esta ruta no precisa de parámetros. 
+*Esta ruta no precisa de parámetros.*
 
 ### Ejemplo:
 Por ejemplo, con una petición a:
