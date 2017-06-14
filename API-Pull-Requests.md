@@ -1,0 +1,128 @@
+A través de la API de Anvireco es posible obtener datos sobre pull requests de repositorios obtenidos de GitHub.
+
+**NOTA:** En los ejemplos se utilizará `http://localhost:3000` como ruta de ejemplo donde estaría desplegada una versión local de Anvireco.
+
+## Obtención de una pull request
+Una petición `GET` a la siguiente ruta permite obtener datos de una pull request concreta:
+
+```
+/api/pull/:usuario/:nombre_repositorio/:número_pull_request
+```
+
+### Parámetros:
+* `:usuario` usuario/organización propietario del repositorio.
+* `:nombre_repositorio` nombre del repositorio.
+* `:número_pull_request` número de la pull request.
+
+### Ejemplo:
+Por ejemplo, la pull request número `28` del repositorio `TFM2016_Analisis-Visual-Revisiones-Codigo` creado por `mjuez` se obtiene desde:
+
+```
+http://localhost:3000/api/pull/mjuez/TFM2016_Analisis-Visual-Revisiones-Codigo/28
+```
+
+Se obtiene la siguiente respuesta JSON:
+
+```json
+{
+    "_id": "593a76ffde9e290011e6e4e8",
+    "id": 116943347,
+    "html_url": "https://github.com/mjuez/TFM2016_Analisis-Visual-Revisiones-Codigo/pull/28",
+    "number": 28,
+    "state": "closed",
+    "locked": false,
+    "title": "Cierre de Sprint 5 / Prueba codebeat",
+    "body": "Integración de todos los cambios realizados durante...",
+    "created_at": "2017-04-21T09:16:23.000Z",
+    "updated_at": "2017-04-28T08:41:46.000Z",
+    "closed_at": "2017-04-21T09:18:39.000Z",
+    "merged_at": "2017-04-21T09:18:39.000Z",
+    "merge_commit_sha": "949af47a0572484c14f06d7fc72f4c26d8a4af12",
+    "__v": 0,
+    "changed_files": 109,
+    "deletions": 26,
+    "additions": 17100,
+    "commits": 26,
+    "comments": 1,
+    "merged_by": {
+        "site_admin": false,
+        "type": "User",
+        "received_events_url": "https://api.github.com/users/mjuez/received_events",
+        "events_url": "https://api.github.com/users/mjuez/events{/privacy}",
+        "repos_url": "https://api.github.com/users/mjuez/repos",
+        "organizations_url": "https://api.github.com/users/mjuez/orgs",
+        "subscriptions_url": "https://api.github.com/users/mjuez/subscriptions",
+        "starred_url": "https://api.github.com/users/mjuez/starred{/owner}{/repo}",
+        "gists_url": "https://api.github.com/users/mjuez/gists{/gist_id}",
+        "following_url": "https://api.github.com/users/mjuez/following{/other_user}",
+        "followers_url": "https://api.github.com/users/mjuez/followers",
+        "html_url": "https://github.com/mjuez",
+        "url": "https://api.github.com/users/mjuez",
+        "gravatar_id": "",
+        "avatar_url": "https://avatars1.githubusercontent.com/u/7154276?v=3",
+        "id": 7154276,
+        "login": "mjuez"
+    },
+    "mergeable": null,
+    "merged": true,
+    "review_comments": 1,
+    "reviews": 3,
+    "user": {
+        "id": 7154276,
+        "login": "mjuez"
+    },
+    "base": {
+        "user": {
+            "id": 7154276,
+            "login": "mjuez"
+        },
+        "repo": {
+            "name": "TFM2016_Analisis-Visual-Revisiones-Codigo",
+            "id": 69180490,
+            "owner": {
+                "id": 7154276,
+                "login": "mjuez"
+            }
+        }
+    },
+    "head": {
+        "user": {
+            "id": 7154276,
+            "login": "mjuez"
+        },
+        "repo": {
+            "name": "TFM2016_Analisis-Visual-Revisiones-Codigo",
+            "id": 69180490,
+            "owner": {
+                "id": 7154276,
+                "login": "mjuez"
+            }
+        }
+    },
+    "milestone": {
+        "closed_at": "2017-04-21T09:29:19.000Z",
+        "due_on": "2017-04-21T07:00:00.000Z",
+        "updated_at": "2017-04-21T09:29:19.000Z",
+        "created_at": "2017-04-08T15:32:54.000Z",
+        "state": "closed",
+        "closed_issues": 8,
+        "open_issues": 0,
+        "description": "Estudio de la API de github y avances en prototipado.",
+        "title": "Sprint 5",
+        "number": 5,
+        "id": 2444717,
+        "creator": {
+            "id": 7154276,
+            "login": "mjuez"
+        }
+    },
+    "requested_reviewers": [],
+    "assignees": [
+        {
+            "_id": "593a7701de9e290011e6e4f5",
+            "id": 7154276,
+            "login": "mjuez"
+        }
+    ]
+}
+```
