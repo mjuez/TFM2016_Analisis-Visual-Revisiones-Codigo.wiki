@@ -51,7 +51,7 @@ Un código `404` significa que el recurso solicitado no existe, y por tanto no s
 
 ```json
 { 
-    message: "Page not found."
+    "message": "Page not found."
 }
 ```
 
@@ -60,7 +60,7 @@ Un código `500` significa que ha ocurrido algun problema interno en la API, por
 
 ```json
 { 
-    message: "Oops, something went wrong."
+    "message": "Oops, something went wrong."
 }
 ```
 
