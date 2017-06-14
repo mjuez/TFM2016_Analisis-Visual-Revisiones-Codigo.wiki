@@ -1,7 +1,11 @@
 Anvireco ofrece una API REST pública con diferentes puntos de acceso (rutas) para la obtención de recursos como por ejemplo pull requests.
 
 ## Ruta base
-La ruta base de la API de la herramienta es la ruta donde está desplegada la aplicación seguida de `/api`. Por ejemplo, si la aplicación está desplegada en `http://localhost:3000`, la API es accesible desde `http://localhost:3000/api`.
+La ruta base de la API de la herramienta es la ruta donde está desplegada la aplicación seguida de `/api`. Por ejemplo, si la aplicación está desplegada en `http://localhost:3000`, la API es accesible desde: 
+
+```url
+http://localhost:3000/api
+```
 
 ## Posibles códigos de respuesta
 Las llamadas a la API pueden tener los siguientes códigos de respuesta:
@@ -61,7 +65,13 @@ Un código `500` significa que ha ocurrido algun problema interno en la API, por
 ```
 
 ## Paginación de resultados
-Algunos recursos de la API, como por ejemplo el listado de pull requests, ofrecen paginación. Cada página retorna **100 resultados** (actualmente el número de resultados por página no se puede parametrizar). Para acceder a una página concreta se debe especificar en la ruta `/page/:número_página`, por ejemplo, para obtener la primera página de todas las pull requests almacenadas la ruta sería: `http://localhost:3000/api/pulls/page/1`. El formato de la respuesta de resultados paginados es el siguiente:
+Algunos recursos de la API, como por ejemplo el listado de pull requests, ofrecen paginación. Cada página retorna **100 resultados** (actualmente el número de resultados por página no se puede parametrizar). Para acceder a una página concreta se debe especificar en la ruta `/page/:número_página`, por ejemplo, para obtener la primera página de todas las pull requests almacenadas la ruta sería: 
+
+```url
+http://localhost:3000/api/pulls/page/1
+```
+
+El formato de la respuesta de resultados paginados es el siguiente:
 
 ```json
 {
@@ -76,6 +86,12 @@ Algunos recursos de la API, como por ejemplo el listado de pull requests, ofrece
 **NOTA:** La primera página siempre es `1`, no `0`.
 
 ## Ordenación de resultados
-Algunos recursos de la API, como por ejemplo el listado de pull requests, ofrecen ordenación de resultados. Para ordenar los resultados por un criterio concreto se debe especificar en la ruta `/order/:criterio/:dirección`, por ejemplo, para obtener el listado de pull requests ordenado por nombre de la A-Z (dirección ascendente), la ruta sería la siguiente: `http://localhost:3000/api/pulls/order/name/asc`. Hay dos tipos de dirección:
+Algunos recursos de la API, como por ejemplo el listado de pull requests, ofrecen ordenación de resultados. Para ordenar los resultados por un criterio concreto se debe especificar en la ruta `/order/:criterio/:dirección`, por ejemplo, para obtener el listado de pull requests ordenado por nombre de la A-Z (dirección ascendente), la ruta sería la siguiente:
+
+```url
+http://localhost:3000/api/pulls/order/name/asc
+```
+
+Hay dos tipos de dirección:
 * `asc`: Dirección ascendente (A-Z, 0-9).
 * `desc`: Dirección descendente (Z-A, 9-0).
