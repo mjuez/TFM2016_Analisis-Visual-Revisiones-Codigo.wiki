@@ -140,7 +140,7 @@ Si hay más de 100 resultados, se retornan los 100 primeros.
 Esta ruta no precisa de parámetros. 
 
 ### Ejemplo:
-Por ejemplo.
+Por ejemplo, con una petición a:
 
 ```
 http://localhost:3000/api/pulls
