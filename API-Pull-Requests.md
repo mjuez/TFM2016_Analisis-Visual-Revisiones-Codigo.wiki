@@ -6,11 +6,11 @@ A través de la API de Anvireco es posible obtener datos sobre pull requests de 
 Una petición `GET` a la siguiente ruta permite obtener datos de una pull request concreta:
 
 ```
-/api/pull/:usuario/:nombre_repositorio/:número_pull_request
+/api/pull/:propietario_repositorio/:nombre_repositorio/:número_pull_request
 ```
 
 ### Parámetros:
-* `:usuario` usuario/organización propietario del repositorio.
+* `:propietario_repositorio` usuario/organización propietario del repositorio.
 * `:nombre_repositorio` nombre del repositorio.
 * `:número_pull_request` número de la pull request.
 
@@ -201,7 +201,10 @@ Una petición `GET` a la siguiente ruta permite obtener una página del listado 
 ```
 
 ### Parámetros:
-* `:criterio` es el criterio de ordenación, puede ser por fecha (`date`), por nombre (`name`), o por número de revisiones (`reviews`).
+* `:criterio` es el criterio de ordenación, puede tomar los siguientes valores:
+  * `date` ordenación por fecha.
+  * `name` ordenación por nombre.
+  * `reviews` ordenación por número de revisiones.
 * `:dirección` puede ser ascendente (`asc`) o descendente (`desc`).
 * `:número_página` número de página [1..n]
 
@@ -210,6 +213,32 @@ Por ejemplo, con una petición a:
 
 ```
 http://localhost:3000/api/pulls/order/date/asc/page/1
+```
+
+Se obtiene una respuesta JSON similar a la mostrada en [Obtención de listado de pull requests](#obtención-de-listado-de-pull-requests)
+
+## Obtención de listado de pull requests de un repositorio concreto, ordenado y paginado
+Una petición `GET` a la siguiente ruta permite obtener una página del listado de pull requests de un repositorio concreto ordenados siguiendo un criterio determinado.
+
+```
+/api/pulls/filter/repo/:propietario_repositorio/:nombre_repositorio/order/:criterio/:dirección/page/:número_página
+```
+
+### Parámetros:
+* `:propietario_repositorio` usuario/organización propietario del repositorio.
+* `:nombre_repositorio` nombre del repositorio.
+* `:criterio` es el criterio de ordenación, puede tomar los siguientes valores:
+  * `date` ordenación por fecha.
+  * `name` ordenación por nombre.
+  * `reviews` ordenación por número de revisiones.
+* `:dirección` puede ser ascendente (`asc`) o descendente (`desc`).
+* `:número_página` número de página [1..n]
+
+### Ejemplo:
+Por ejemplo, con una petición a:
+
+```
+http://localhost:3000/api/pulls/filter/repo/mjuez/TFM2016_Analisis-Visual-Revisiones-Codigo/order/date/asc/page/1
 ```
 
 Se obtiene una respuesta JSON similar a la mostrada en [Obtención de listado de pull requests](#obtención-de-listado-de-pull-requests)
