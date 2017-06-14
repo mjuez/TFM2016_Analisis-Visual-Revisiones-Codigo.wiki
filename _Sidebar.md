@@ -2,3 +2,5 @@
 * [[Uso de la API]]
   * [[Pull Requests | API Pull Requests]]
   * [[Usuarios | API Usuarios]]
+  * [[Revisiones | API Revisiones]]
+  * [[Comentarios de revisión | API Comentarios de revisión]]
