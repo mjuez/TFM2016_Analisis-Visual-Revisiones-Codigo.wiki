@@ -17,7 +17,7 @@ Un código `200` significa que la petición se ha procesado correctamente, el cu
     "full_name": "mjuez/TFM2016_Analisis-Visual-Revisiones-Codigo",
     "private": false,
     "html_url": "https://github.com/mjuez/TFM2016_Analisis-Visual-Revisiones-Codigo",
-    "description": "El trabajo tiene como objetivo analizar el uso de revisiones de código...",
+    "description": "El trabajo tiene como objetivo analizar...",
     "language": "TypeScript",
     "fork": false,
     "created_at": "2016-09-25T17:49:49.000Z",
@@ -60,5 +60,22 @@ Un código `500` significa que ha ocurrido algun problema interno en la API, por
 }
 ```
 
-## Paginación
-Algunos recursos de la API como por ejemplo el listado de pull request ofrecen paginación. Cada página retorna **100 resultados** (actualmente el número de resultados por página no se puede parametrizar).
+## Paginación de resultados
+Algunos recursos de la API, como por ejemplo el listado de pull requests, ofrecen paginación. Cada página retorna **100 resultados** (actualmente el número de resultados por página no se puede parametrizar). Para acceder a una página concreta se debe especificar en la ruta `/page/:número_página`, por ejemplo, para obtener la primera página de todas las pull requests almacenadas la ruta sería: `http://localhost:3000/api/pulls/page/1`. El formato de la respuesta de resultados paginados es el siguiente:
+
+```json
+{
+    "data": [ ... ],
+    "last_page": 1
+}
+```
+
+* `data` contiene un array de recursos solicitados.
+* `last_page` indica el número de la última página.
+
+**NOTA:** La primera página siempre es `1`, no `0`.
+
+## Ordenación de resultados
+Algunos recursos de la API, como por ejemplo el listado de pull requests, ofrecen ordenación de resultados. Para ordenar los resultados por un criterio concreto se debe especificar en la ruta `/order/:criterio/:dirección`, por ejemplo, para obtener el listado de pull requests ordenado por nombre de la A-Z (dirección ascendente), la ruta sería la siguiente: `http://localhost:3000/api/pulls/order/name/asc`. Hay dos tipos de dirección:
+* `asc`: Dirección ascendente (A-Z, 0-9).
+* `desc`: Dirección descendente (Z-A, 9-0).
