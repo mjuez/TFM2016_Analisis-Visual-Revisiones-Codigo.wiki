@@ -141,3 +141,33 @@ http://localhost:3000/api/users/order/date/asc/page/1
 ```
 
 Se obtiene una respuesta similar a la mostrada en [Obtención de listado de usuarios](#obtención-de-listado-de-usuarios).
+
+## Estadísticas medias de valores numéricos de todos los usuarios
+Una petición `GET` a la siguiente ruta permite obtener los siguientes valores medios de todos los usuarios almacenados:
+* `pull_request_count` pull requests creadas.
+* `reviews_count` revisiones.
+* `review_comments_count` comentarios de revisión.
+
+```
+/api/users/stats/means
+```
+
+### Parámetros:
+*Esta ruta no precisa de parámetros.*
+
+### Ejemplo:
+Por ejemplo, con una petición a:
+
+```
+http://localhost:3000/api/users/stats/means
+```
+
+Se obtiene la siguiente respuesta JSON:
+
+```json
+{
+    "pull_request_count": 8,
+    "reviews_count": 6,
+    "review_comments_count": 22
+}
+```
