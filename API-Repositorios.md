@@ -226,30 +226,30 @@ http://localhost:3000/api/repo/mjuez/TFM2016_Analisis-Visual-Revisiones-Codigo/c
 
 En este caso se obtiene una respuesta con datos en formato **csv** con las siguientes columnas:
 
-* "review_id"
-* "repository_id"
-* "repository_owner"
-* "repository_name"
-* "language"
-* "repository_creation_date"
-* "repository_update_date"
-* "pull_request_id"
-* "pull_request_title"
-* "pull_request_body"
-* "pull_request_state"
-* "pull_request_locked"
-* "pull_request_creation_date"
-* "pull_request_update_date"
-* "pull_request_close_date"
-* "pull_request_merged"
-* "pull_request_mergeable"
-* "pull_request_comments"
-* "pull_request_reviews"
-* "pull_request_review_comments"
-* "pull_request_commits"
-* "pull_request_additions"
-* "pull_request_deletions"
-* "pull_request_changed_files"
-* "review_state"
-* "review_body"
-* "reviewer_login"
+* `review_id` identificador único de GitHub de la revisión.
+* `repository_id` identificador único de GitHub del repositorio.
+* `repository_owner` propietario del repositorio.
+* `repository_name` nombre del repositorio.
+* `language` lenguaje de código del repositorio.
+* `repository_creation_date` fecha de creación del repositorio.
+* `repository_update_date` fecha de actualización del repositorio
+* `pull_request_id` identificador único de GitHub de la pull request.
+* `pull_request_title` título de la pull request.
+* `pull_request_body` cuerpo de la pull request.
+* `pull_request_state` estado de la pull request (`open`/`closed`).
+* `pull_request_locked` si la pull request está bloqueada (`true`/`false`).
+* `pull_request_creation_date` fecha de creación de la pull request.
+* `pull_request_update_date` fecha de actualización de la pull request.
+* `pull_request_close_date` fecha de cierre de la pull request.
+* `pull_request_merged` si la pull request ha sido fusionada (`true`/`false`).
+* `pull_request_mergeable` si la pull request se puede fusionar (`true`/`false`).
+* `pull_request_comments` número de comentarios de la pull request.
+* `pull_request_reviews` número de revisiones de la pull request.
+* `pull_request_review_comments` número de comentarios de revisión de la pull request.
+* `pull_request_commits` número de commits de la pull request.
+* `pull_request_additions` número de líneas añadidas de la pull request.
+* `pull_request_deletions` número de líneas eliminadas de la pull request.
+* `pull_request_changed_files` número de ficheros modificados de la pull request.
+* `review_state` estado de la revisión (`APPROVED`, `COMMENTED`, `CHANGES_REQUESTED`, `DISMISSED`).
+* `review_body` cuerpo de la revisión.
+* `reviewer_login` login del usuario revisor.
