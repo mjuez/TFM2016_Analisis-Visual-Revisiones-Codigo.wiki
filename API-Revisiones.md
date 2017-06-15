@@ -163,3 +163,166 @@ Se obtiene la siguiente respuesta JSON:
     ]
 }
 ```
+
+## Estadísticas temporales filtradas por repositorio
+Una petición `GET` a la siguiente ruta permite obtener las estadísticas sobre revisiones realizadas en un repositorio largo del tiempo.
+
+```
+/api/reviews/filter/repo/:propietario_repositorio/:nombre_repositorio/stats/alltime
+```
+
+Las estadísticas son calculadas desde el momento en el que se realiza la primera revisión en una pull request del repositorio hasta el momento en el que hace la última. 
+
+El periodo de tiempo es dividido en un máximo de 20 segmentos.
+
+El tamaño mínimo de segmento es un día, por lo que si el número de días entre la primera y la última revisión es menor de 20, habrá tantos segmentos como días.
+
+### Parámetros:
+* `:propietario_repositorio` usuario/organización propietario del repositorio.
+* `:nombre_repositorio` nombre del repositorio.
+
+### Ejemplo:
+Por ejemplo, con una petición a:
+
+```
+http://localhost:3000/api/reviews/filter/repo/mjuez/TFM2016_Analisis-Visual-Revisiones-Codigo/stats/alltime
+```
+
+Se obtiene la siguiente respuesta JSON:
+
+```json
+{
+    "labels": [
+        "20/04/2017 - 21/04/2017",
+        "21/04/2017 - 22/04/2017",
+        "22/04/2017 - 24/04/2017",
+        "24/04/2017 - 25/04/2017",
+        "25/04/2017 - 26/04/2017",
+        "26/04/2017 - 27/04/2017",
+        "27/04/2017 - 28/04/2017",
+        "28/04/2017 - 29/04/2017",
+        "29/04/2017 - 30/04/2017",
+        "30/04/2017 - 02/05/2017",
+        "02/05/2017 - 03/05/2017",
+        "03/05/2017 - 04/05/2017",
+        "04/05/2017 - 05/05/2017",
+        "05/05/2017 - 06/05/2017",
+        "06/05/2017 - 07/05/2017",
+        "07/05/2017 - 08/05/2017",
+        "08/05/2017 - 09/05/2017",
+        "09/05/2017 - 11/05/2017",
+        "11/05/2017 - 12/05/2017",
+        "12/05/2017 - 13/05/2017"
+    ],
+    "all": [
+        2,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+    ],
+    "approved": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+    ],
+    "commented": [
+        2,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+    ],
+    "changes_requested": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+    ],
+    "dismissed": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+    ]
+}
+```
