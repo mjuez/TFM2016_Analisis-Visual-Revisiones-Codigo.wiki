@@ -14,7 +14,7 @@ Una petición `GET` a la siguiente ruta permite obtener el estado actual del ges
 El gestor de tareas puede tener tres estados diferentes:
 
 * **En ejecución**: Actualmente la herramienta se encuentra obteniendo datos de repositorios de GitHub.
-* **Esperando tareas**: Actualmente la herramienta se encuentra a la espera de tareas para obtener datos.
+* **No hay tareas pendientes**: Actualmente la herramienta se encuentra a la espera de tareas para obtener datos.
 * **Error de API**: La API de GitHub puede retornar algun tipo de error. El más común es el error `403` que ocurre cuando la herramienta ha excedido el límite de 5000 peticiones por hora. Éste estado significa que el gestor de tareas se encuentra detenido a la espera de que el error de la API de GitHub se resuelva.
 
 ### Parámetros:
