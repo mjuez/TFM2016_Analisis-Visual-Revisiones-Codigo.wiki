@@ -225,6 +225,31 @@ http://localhost:3000/api/repo/mjuez/TFM2016_Analisis-Visual-Revisiones-Codigo/c
 ```
 
 En este caso se obtiene una respuesta con datos en formato **csv** con las siguientes columnas:
-```
-"review_id","repository_id","repository_owner","repository_name","language","repository_creation_date","repository_update_date","pull_request_id","pull_request_title","pull_request_body","pull_request_state","pull_request_locked","pull_request_creation_date","pull_request_update_date","pull_request_close_date","pull_request_merged","pull_request_mergeable","pull_request_comments","pull_request_reviews","pull_request_review_comments","pull_request_commits","pull_request_additions","pull_request_deletions","pull_request_changed_files","review_state","review_body","reviewer_login"
-```
+
+* "review_id"
+* "repository_id"
+* "repository_owner"
+* "repository_name"
+* "language"
+* "repository_creation_date"
+* "repository_update_date"
+* "pull_request_id"
+* "pull_request_title"
+* "pull_request_body"
+* "pull_request_state"
+* "pull_request_locked"
+* "pull_request_creation_date"
+* "pull_request_update_date"
+* "pull_request_close_date"
+* "pull_request_merged"
+* "pull_request_mergeable"
+* "pull_request_comments"
+* "pull_request_reviews"
+* "pull_request_review_comments"
+* "pull_request_commits"
+* "pull_request_additions"
+* "pull_request_deletions"
+* "pull_request_changed_files"
+* "review_state"
+* "review_body"
+* "reviewer_login"
