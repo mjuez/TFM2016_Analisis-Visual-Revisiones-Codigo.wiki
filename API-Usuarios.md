@@ -92,3 +92,52 @@ Se obtiene la siguiente respuesta JSON:
     "last_page": 16
 }
 ```
+
+## Obtención de listado de usuarios paginado
+Una petición `GET` a la siguiente ruta permite obtener una página del listado de usuarios almacenados. Los resultados están ordenados ascendentemente por fecha de creación.
+
+```
+/api/users/page/:número_página
+```
+
+### Parámetros:
+* `:número_página` número de página [1..n]
+
+### Ejemplo:
+Por ejemplo, con una petición a:
+
+```
+http://localhost:3000/api/users/page/1
+```
+
+Se obtiene una respuesta similar a la mostrada en [Obtención de listado de usuarios](#obtención-de-listado-de-usuarios).
+
+## Obtención de listado de usuarios ordenado y paginado
+Una petición `GET` a la siguiente ruta permite obtener una página del listado de usuarios almacenados ordenados por un criterio concreto.
+
+```
+/api/users/order/:criterio/:dirección/page/:número_página
+```
+
+### Parámetros:
+* `:criterio` es el criterio de ordenación, puede tomar los siguientes valores:
+  * `date` ordenación por fecha.
+  * `name` ordenación por nombre.
+  * `pullrequests` ordenación por número de pull requests creadas.
+  * `reviews` ordenación por número de revisiones.
+    * `reviews/approved` ordenación por número de revisiones aprobadas.
+    * `reviews/commented` ordenación por número de revisiones comentadas.
+    * `reviews/changes_requested` ordenación por número de revisiones con petición de cambios.
+    * `reviews/dismissed` ordenación por número de revisiones descartadas.
+  * `reviewcomments` ordenación por número de comentarios de revisión.
+* `:dirección` puede ser ascendente (`asc`) o descendente (`desc`).
+* `:número_página` número de página [1..n]
+
+### Ejemplo:
+Por ejemplo, con una petición a:
+
+```
+http://localhost:3000/api/users/order/date/asc/page/1
+```
+
+Se obtiene una respuesta similar a la mostrada en [Obtención de listado de usuarios](#obtención-de-listado-de-usuarios).
