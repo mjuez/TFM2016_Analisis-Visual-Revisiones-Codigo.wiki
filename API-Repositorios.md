@@ -205,3 +205,26 @@ Se obtiene la siguiente respuesta JSON:
     "review_comments_count": 16292
 }
 ```
+
+## Fichero CSV con datos sobre pull requests y revisiones de un repositorio
+Una petición `GET` a la siguiente ruta permite obtener un fichero .CSV con datos sobre las pull request y sus revisiones de un repositorio concreto.
+
+```
+/api/repo/:propietario_repositorio/:nombre_repositorio/csv
+```
+
+### Parámetros:
+* `:propietario_repositorio` usuario/organización propietario del repositorio.
+* `:nombre_repositorio` nombre del repositorio.
+
+### Ejemplo:
+Por ejemplo, el fichero CSV del repositorio `mjuez/TFM2016_Analisis-Visual-Revisiones-Codigo` se obtiene desde:
+
+```
+http://localhost:3000/api/repo/mjuez/TFM2016_Analisis-Visual-Revisiones-Codigo/csv
+```
+
+En este caso se obtiene una respuesta con datos en formato **csv** con las siguientes columnas:
+```
+"review_id","repository_id","repository_owner","repository_name","language","repository_creation_date","repository_update_date","pull_request_id","pull_request_title","pull_request_body","pull_request_state","pull_request_locked","pull_request_creation_date","pull_request_update_date","pull_request_close_date","pull_request_merged","pull_request_mergeable","pull_request_comments","pull_request_reviews","pull_request_review_comments","pull_request_commits","pull_request_additions","pull_request_deletions","pull_request_changed_files","review_state","review_body","reviewer_login"
+```
