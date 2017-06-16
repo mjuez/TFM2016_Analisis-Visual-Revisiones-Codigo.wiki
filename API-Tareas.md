@@ -99,3 +99,32 @@ Se obtiene la siguiente respuesta JSON:
     ...
 ]
 ```
+
+## Creación de una tarea
+Una petición `POST` a la siguiente ruta permite crear una tarea para obtener datos de un repositorio de GitHub.
+
+```
+/api/task/:propietario_repositorio/:nombre_repositorio
+```
+
+### Parámetros:
+
+* `:propietario_repositorio` usuario/organización propietario del repositorio.
+* `:nombre_repositorio` nombre del repositorio
+
+### Ejemplo:
+Por ejemplo, con una petición a:
+
+```
+http://localhost:3000/api/task/mjuez/TFM2016_Analisis-Visual-Revisiones-Codigo
+```
+
+Se encola una nueva tarea y se obtiene la siguiente respuesta JSON:
+
+```json
+{
+    "message": "task created successfully."
+}
+```
+
+**NOTA:** Si el repositorio no existe en GitHub, se obtiene una respuesta con código de error `500`.
