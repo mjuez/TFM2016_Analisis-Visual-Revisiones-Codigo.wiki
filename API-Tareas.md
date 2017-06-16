@@ -34,3 +34,68 @@ Se obtiene la siguiente respuesta JSON:
     "status": "no tasks pending"
 }
 ```
+
+## Obtención de listado de tareas
+Una petición `GET` a la siguiente ruta permite obtener un listado de tareas.
+
+```
+/api/tasks/:filtro
+```
+
+### Parámetros:
+
+* `:filtro` el filtro del listado de tareas puede tomar dos valores:
+  * `all` se muestran todas las tareas (pendientes y completadas).
+  * `pending` se muestran únicamente las tareas pendientes.
+
+### Ejemplo:
+Por ejemplo, con una petición a:
+
+```
+http://localhost:3000/api/tasks/all
+```
+
+Se obtiene la siguiente respuesta JSON:
+
+```json
+[
+    {
+        "_document": {
+            "_id": "5937fa94c857f7001107f944",
+            "type": 0,
+            "is_completed": true,
+            "creation_date": "2017-06-07T13:07:32.033Z",
+            "start_date": "2017-06-07T13:07:32.327Z",
+            "end_date": "2017-06-07T13:14:38.402Z",
+            "owner": "elastic",
+            "repository": "elasticsearch",
+            "__v": 0,
+            "current_page": null
+        }
+    },
+    {
+        "_document": {
+            "_id": "5937fa94c857f7001107f945",
+            "type": 1,
+            "is_completed": true,
+            "creation_date": "2017-06-07T13:07:32.114Z",
+            "start_date": "2017-06-07T15:07:32.076Z",
+            "end_date": "2017-06-07T15:35:22.736Z",
+            "owner": "elastic",
+            "repository": "elasticsearch",
+            "parent": "5937fa94c857f7001107f944",
+            "last_processed": 25103,
+            "__v": 0,
+            "current_page": 1
+        },
+        "_parentTask": {
+            "_document": {
+                "_id": "5937fa94c857f7001107f944",
+                "type": 0,
+                ...
+            }
+        }
+    },
+    ...
+]
+```
