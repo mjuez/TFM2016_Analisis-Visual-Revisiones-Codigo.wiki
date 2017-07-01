@@ -4,7 +4,7 @@ Anvireco posee un cliente web para el análisis visual de revisiones de código.
 * A nivel de pull request.
 * A nivel de usuario.
 
-## Ruta del cliente
+## Ruta de acceso al cliente
 
 El cliente web es accesible desde la raíz (`/`) de la ruta donde está desplegada la aplicación. Si está desplegada en `http://localhost:3000/`, el cliente se encuentra en esa misma dirección.
 
