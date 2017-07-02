@@ -57,3 +57,11 @@ Al pulsar en el nombre de uno de los repositorios, se navega a su página de an�
 * Número de comentarios de revisión a lo largo del tiempo.
 
 ![Vista de repositorio](http://i.imgur.com/QSMcHIS.png)
+
+### Acciones en la vista de repositorio
+
+En la parte superior derecha hay tres botones que permiten hacer varias acciones sobre el repositorio:
+
+* *Pull Requests*: muestra el listado de pull requests de ese repositorio.
+* *CSV de Revisiones*: descarga de un fichero `.csv` con datos sobre revisiones y pull requests del repositorio.
+* *Ver en GitHub*: redirecciona a la página del repositorio en GitHub.
