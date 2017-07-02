@@ -39,6 +39,21 @@ El listado cuenta con un sistema de paginación en la parte inferior de la vista
 
 ## Análisis de datos de un repositorio
 
-Al pulsar en el nombre de uno de los repositorios, se navega a su página de análisis visual, donde se muestran una serie de gráficos.
+Al pulsar en el nombre de uno de los repositorios, se navega a su página de análisis visual, donde se muestran una serie de gráficos:
+
+* Gráficos comparativos del repositorio con los valores medios de todos los repositorios almacenados:
+  * Número de stargazers.
+  * Número de watchers.
+  * Número de forks.
+  * Número de pull requests.
+  * Número de revisiones.
+  * Número de comentarios de revisión.
+* Gráficos comparativos sobre revisiones del repositorio:
+  * Porcentaje de revisiones de cada tipo (comentadas, aprobadas, con petición de cambios, descartadas).
+  * Número de revisiones a lo largo del tiempo.
+* Gráficos comparativos sobre pull requests del repositorio:
+  * Porcentaje de pull requests abiertas y cerradas.
+  * Número de pull requests a lo largo del tiempo.
+* Número de comentarios de revisión a lo largo del tiempo.
 
 ![Vista de repositorio](http://i.imgur.com/QSMcHIS.png)
