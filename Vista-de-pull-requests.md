@@ -25,3 +25,23 @@ La ordenación se puede hacer de forma ascendente (0-9, a-z...) o de forma desce
 <p align="center">
 <img src="http://i.imgur.com/rR44CT5.png" alt="Ordenando pull requests">
 </p>
+
+**NOTA:** La orientación de la flecha indica el tipo de ordenación. Ascendente hacia arriba, descendente hacia abajo.
+
+## Información de una pull request
+
+Cada elemento de la lista contiene la siguiente información:
+* Título de la pull request.
+* Repositorio al que pertenece la pull request.
+* Número de la pull request.
+* Usuario creador de la pull request.
+* Número de revisiones.
+* Número de comentarios de revisión.
+
+<p align="center">
+<img src="http://i.imgur.com/2fQ1KcL.png" alt="Elemento de la lista">
+</p>
+
+## Paginación de resultados
+
+El listado cuenta con un sistema de paginación en la parte inferior de la vista. Cada página contiene un máximo de 100 elementos.
