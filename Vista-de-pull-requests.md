@@ -49,3 +49,24 @@ El listado cuenta con un sistema de paginación en la parte inferior de la vista
 <p align="center">
 <img src="http://i.imgur.com/uzcoOv1.png" alt="Paginación de resultados">
 </p>
+
+## Análisis de datos de una pull request
+
+Al pulsar en el nombre de una de las pull requests, se navega a su página de análisis visual, donde se muestran una serie de gráficos:
+
+* Gráficos comparativos sobre el tamaño de la pull request:
+  * Número líneas añadidas y eliminadas.
+* Gráficos comparativos de la pull request con los valores medios de todas las pull requests almacenadas: 
+  * Número de líneas añadidas.
+  * Número de líneas eliminadas.
+  * Número de ficheros modificados.
+  * Número de commits.
+  * Número de comentarios.
+  * Número de revisiones.
+  * Número de comentarios de revisión.
+
+![Vista de pull request](http://i.imgur.com/oBe4Fjb.png)
+
+### Acciones en la vista de repositorio
+
+En la parte superior derecha hay un botón **Ver en GitHub** que redirecciona a la página de la pull request en GitHub.
