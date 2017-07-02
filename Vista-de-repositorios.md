@@ -41,3 +41,4 @@ El listado cuenta con un sistema de paginación en la parte inferior de la vista
 
 Al pulsar en el nombre de uno de los repositorios, se navega a su página de análisis visual, donde se muestran una serie de gráficos.
 
+[Vista de repositorio](http://i.imgur.com/QSMcHIS.png)
