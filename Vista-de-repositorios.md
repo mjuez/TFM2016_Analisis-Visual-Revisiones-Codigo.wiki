@@ -62,6 +62,6 @@ Al pulsar en el nombre de uno de los repositorios, se navega a su página de an�
 
 En la parte superior derecha hay tres botones que permiten hacer varias acciones sobre el repositorio:
 
-* *Pull Requests*: muestra el listado de pull requests de ese repositorio.
-* *CSV de Revisiones*: descarga de un fichero `.csv` con datos sobre revisiones y pull requests del repositorio.
-* *Ver en GitHub*: redirecciona a la página del repositorio en GitHub.
+* **Pull Requests**: muestra el listado de pull requests de ese repositorio.
+* **CSV de Revisiones**: descarga de un fichero `.csv` con datos sobre revisiones y pull requests del repositorio.
+* **Ver en GitHub**: redirecciona a la página del repositorio en GitHub.
