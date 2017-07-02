@@ -45,3 +45,7 @@ Cada elemento de la lista contiene la siguiente información:
 ## Paginación de resultados
 
 El listado cuenta con un sistema de paginación en la parte inferior de la vista. Cada página contiene un máximo de 100 elementos.
+
+<p align="center">
+<img src="http://i.imgur.com/uzcoOv1.png" alt="Paginación de resultados">
+</p>
