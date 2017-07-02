@@ -20,7 +20,7 @@ Al situar el cursor en un punto concreto del gráfico, se muestra una caja con i
 
 Por defecto se muestran todos los datos, pero se pueden ocultar series pulsando en su elemento de la leyenda, permitiendo así visualizaciones más flexibles.
 
-En el ejemplo mostrado a continuación, se puede observar como se han ocultado todas las series excepto "Con petición de cambios" y "Aprobadas"
+En el ejemplo mostrado a continuación, se puede observar como se han ocultado todas las series excepto "Con petición de cambios" y "Aprobadas".
 
 ![Selección de datos a mostrar](http://i.imgur.com/EEUF47Q.png)
 
