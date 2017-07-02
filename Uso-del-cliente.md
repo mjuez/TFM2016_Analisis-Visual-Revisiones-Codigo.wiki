@@ -20,3 +20,7 @@ A continuación se muestra una imagen con los elementos que se pueden encontrar 
   * **Esperando tareas:** la herramienta de obtención de datos está a la espera de que nuevos repositorios sean encolados.
   * **Obteniendo datos:** la herramienta está ocupada obteniendo datos de GitHub.
   * **Error API GitHub:** el gestor de tareas se encuentra pausado debido a un error de la API de GitHub, la obtención de datos se reanudará más adelante automáticamente.
+
+<p align="center">
+<img src="http://i.imgur.com/hSWkbOd.png" alt="Estados gestor de tareas" />
+</p>
