@@ -77,7 +77,7 @@ Se obtiene la siguiente respuesta JSON:
 ```
 
 ## Estadísticas temporales filtradas por repositorio
-Una petición `GET` a la siguiente ruta permite obtener las estadísticas sobre comentarios de revisión realizados en un repositorio largo del tiempo.
+Una petición `GET` a la siguiente ruta permite obtener las estadísticas sobre comentarios de revisión realizados en un repositorio a lo largo del tiempo.
 
 ```
 /api/reviewcomments/filter/repo/:propietario_repositorio/:nombre_repositorio/stats/alltime
