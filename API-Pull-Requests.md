@@ -335,3 +335,156 @@ http://localhost:3000/api/pulls/filter/user/mjuez/stats/means
 ```
 
 Se obtiene una respuesta JSON similar a la mostrada en [Estadísticas medias de valores numéricos de todas las pull requests](#estadísticas-medias-de-valores-numéricos-de-todas-las-pull-requests).
+
+## Estadísticas temporales filtradas por usuario
+Una petición `GET` a la siguiente ruta permite obtener las estadísticas sobre pull requests creadas por un usuario a lo largo del tiempo.
+
+```
+/api/pulls/filter/user/:usuario/stats/alltime
+```
+
+Las estadísticas son calculadas desde el momento en el que el usuario crea la primera pull request hasta el momento en el que crea la última. 
+
+El periodo de tiempo es dividido en un máximo de 20 segmentos.
+
+El tamaño mínimo de segmento es un día, por lo que si el número de días entre la primera y la última pull request es menor de 20, habrá tantos segmentos como días.
+
+### Parámetros:
+* `:usuario` login de usuario
+
+### Ejemplo:
+Por ejemplo, con una petición a:
+
+```
+http://localhost:3000/api/pulls/filter/user/jasontedor/stats/alltime
+```
+
+Se obtiene la siguiente respuesta JSON:
+
+```json
+{
+    "labels": [
+        "06/07/2015 - 11/08/2015",
+        "11/08/2015 - 15/09/2015",
+        "15/09/2015 - 21/10/2015",
+        "21/10/2015 - 26/11/2015",
+        "26/11/2015 - 01/01/2016",
+        "01/01/2016 - 06/02/2016",
+        "06/02/2016 - 13/03/2016",
+        "13/03/2016 - 18/04/2016",
+        "18/04/2016 - 23/05/2016",
+        "23/05/2016 - 28/06/2016",
+        "28/06/2016 - 03/08/2016",
+        "03/08/2016 - 08/09/2016",
+        "08/09/2016 - 14/10/2016",
+        "14/10/2016 - 19/11/2016",
+        "19/11/2016 - 24/12/2016",
+        "24/12/2016 - 29/01/2017",
+        "29/01/2017 - 06/03/2017",
+        "06/03/2017 - 11/04/2017",
+        "11/04/2017 - 17/05/2017",
+        "17/05/2017 - 22/06/2017"
+    ],
+    "created": [
+        14,
+        34,
+        23,
+        31,
+        22,
+        39,
+        30,
+        23,
+        43,
+        34,
+        26,
+        37,
+        34,
+        51,
+        33,
+        15,
+        30,
+        31,
+        40,
+        28
+    ],
+    "open": 2,
+    "closed": 616
+}
+```
+
+## Estadísticas temporales filtradas por repositorio
+Una petición `GET` a la siguiente ruta permite obtener las estadísticas sobre pull requests creadas en un repositorio a lo largo del tiempo.
+
+```
+/api/pulls/filter/repo/:propietario_repositorio/:nombre_repositorio/stats/alltime
+```
+
+Las estadísticas son calculadas desde el momento en el que se crea la primera pull request del repositorio hasta el momento en el que se crea la última. 
+
+El periodo de tiempo es dividido en un máximo de 20 segmentos.
+
+El tamaño mínimo de segmento es un día, por lo que si el número de días entre la primera y la última pull request es menor de 20, habrá tantos segmentos como días.
+
+### Parámetros:
+* `:propietario_repositorio` usuario/organización propietario del repositorio.
+* `:nombre_repositorio` nombre del repositorio.
+
+### Ejemplo:
+Por ejemplo, con una petición a:
+
+```
+http://localhost:3000/api/pulls/filter/repo/mjuez/TFM2016_Analisis-Visual-Revisiones-Codigo/stats/alltime
+```
+
+Se obtiene la siguiente respuesta JSON:
+
+```json
+{
+    "labels": [
+        "03/10/2016 - 16/10/2016",
+        "16/10/2016 - 30/10/2016",
+        "30/10/2016 - 12/11/2016",
+        "12/11/2016 - 25/11/2016",
+        "25/11/2016 - 09/12/2016",
+        "09/12/2016 - 22/12/2016",
+        "22/12/2016 - 04/01/2017",
+        "04/01/2017 - 18/01/2017",
+        "18/01/2017 - 31/01/2017",
+        "31/01/2017 - 13/02/2017",
+        "13/02/2017 - 27/02/2017",
+        "27/02/2017 - 12/03/2017",
+        "12/03/2017 - 25/03/2017",
+        "25/03/2017 - 08/04/2017",
+        "08/04/2017 - 21/04/2017",
+        "21/04/2017 - 05/05/2017",
+        "05/05/2017 - 18/05/2017",
+        "18/05/2017 - 31/05/2017",
+        "31/05/2017 - 14/06/2017",
+        "14/06/2017 - 27/06/2017"
+    ],
+    "created": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        2,
+        3,
+        2
+    ],
+    "open": 0,
+    "closed": 12
+}
+```
